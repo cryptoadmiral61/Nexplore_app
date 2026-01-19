@@ -33,7 +33,7 @@ https://user-images.githubusercontent.com/71597829/222483501-e63dd60d-a1c6-47a8-
 **Make sure you have the Expo CLI installed before proceeding**
 
 1. Clone this repository.
-```$ git clone https://git@github.com:xtoshi999/nexplore_app.git```
+```$ git clone https://git@github.com:cryptoadmiral61/nexplore_app.git```
 
 
 2. Run `npm install` from inside the root directory.
@@ -56,6 +56,6 @@ $ expo start
 
 ## Author
 
-Nicholas Huynh [@nickhuynhq](https://github.com/xtoshi999)
+Nicholas Huynh [@cryptoadmiral61](https://github.com/cryptoadmiral61)
 
 ![Swag](http://ForTheBadge.com/images/badges/built-with-swag.svg)
